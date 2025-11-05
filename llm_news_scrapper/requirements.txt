@@ -1,0 +1,12 @@
+aiohttp
+feedparser
+trafilatura
+simhash
+sentence-transformers
+hdbscan
+transformers
+fastapi
+uvicorn[standard]
+pydantic
+numpy
+scikit-learn
